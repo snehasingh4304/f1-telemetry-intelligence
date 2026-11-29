@@ -1,0 +1,58 @@
+{
+    "input_directory": "data/processed/2024/bahrain/qualifying",
+    "total_files": 5,
+    "successful_files": 5,
+    "failed_files": 0,
+    "results": [
+        {
+            "input_file": "data/processed/2024/bahrain/qualifying/ver/lap_02_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 345,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/features/2024/bahrain/qualifying/ver/lap_02_with_location_features.csv",
+            "summary_file": "data/features/2024/bahrain/qualifying/ver/lap_02_with_location_lap_summary.csv",
+            "quality_file": "data/features/2024/bahrain/qualifying/ver/lap_02_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/2024/bahrain/qualifying/ver/lap_03_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 507,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/features/2024/bahrain/qualifying/ver/lap_03_with_location_features.csv",
+            "summary_file": "data/features/2024/bahrain/qualifying/ver/lap_03_with_location_lap_summary.csv",
+            "quality_file": "data/features/2024/bahrain/qualifying/ver/lap_03_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/2024/bahrain/qualifying/ver/lap_05_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 356,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/features/2024/bahrain/qualifying/ver/lap_05_with_location_features.csv",
+            "summary_file": "data/features/2024/bahrain/qualifying/ver/lap_05_with_location_lap_summary.csv",
+            "quality_file": "data/features/2024/bahrain/qualifying/ver/lap_05_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/2024/bahrain/qualifying/ver/lap_06_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 401,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/features/2024/bahrain/qualifying/ver/lap_06_with_location_features.csv",
+            "summary_file": "data/features/2024/bahrain/qualifying/ver/lap_06_with_location_lap_summary.csv",
+            "quality_file": "data/features/2024/bahrain/qualifying/ver/lap_06_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/2024/bahrain/qualifying/ver/lap_08_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 350,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/features/2024/bahrain/qualifying/ver/lap_08_with_location_features.csv",
+            "summary_file": "data/features/2024/bahrain/qualifying/ver/lap_08_with_location_lap_summary.csv",
+            "quality_file": "data/features/2024/bahrain/qualifying/ver/lap_08_with_location_quality.json"
+        }
+    ]
+}

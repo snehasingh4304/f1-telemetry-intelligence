@@ -1,0 +1,12 @@
+spatial_zone_id,event_count,unique_drivers,unique_laps,duplicate_driver_lap_groups,entry_position_span,exit_position_span,zone_status,validation_pass
+1,12,2,10,0,0.959153045679372,0.9639956344699634,well_supported_candidate,True
+2,12,2,10,0,1.0387711658831371,0.8753949486864627,well_supported_candidate,True
+3,9,2,8,0,0.48577979728262477,0.7773437002370542,well_supported_candidate,True
+4,12,2,10,0,0.8074990978952528,0.8037675033587135,well_supported_candidate,True
+5,1,1,1,0,0.0,0.0,isolated_event,True
+6,12,2,10,0,0.9781909917864269,0.9124117134256835,well_supported_candidate,True
+7,12,2,10,0,0.9355109856740711,0.8323630829018498,well_supported_candidate,True
+8,1,1,1,0,0.0,0.0,isolated_event,True
+9,11,2,9,0,0.6322012385464575,1.0246325015309736,well_supported_candidate,True
+10,12,2,10,0,1.2135468585114495,1.4168114325882328,well_supported_candidate,True
+11,1,1,1,0,0.0,0.0,isolated_event,True

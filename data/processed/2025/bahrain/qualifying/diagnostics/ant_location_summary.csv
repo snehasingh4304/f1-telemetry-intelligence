@@ -1,0 +1,2 @@
+lap_file,telemetry_samples,matched_locations,match_percentage,mean_abs_offset_ms,output_path,driver,lap_number
+lap_02.csv,350,350,100.0,71.97428571428571,/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/2025/bahrain/qualifying/ant/lap_02_with_location.csv,ANT,2

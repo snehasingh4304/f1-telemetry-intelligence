@@ -1,0 +1,9 @@
+feature_1,feature_2,spearman_correlation
+exit_speed,observed_speed_reduction,-0.8956429982579917
+exit_speed,speed_reduction_pct,-0.9631644803827955
+exit_speed,active_duration_seconds,-0.8973361248386794
+observed_speed_reduction,speed_reduction_pct,0.9723370340506913
+observed_speed_reduction,active_duration_seconds,0.8674933698437182
+speed_reduction_pct,active_duration_seconds,0.9074498208228804
+speed_reduction_pct,full_phase_duration_seconds,0.8644495674951805
+active_duration_seconds,full_phase_duration_seconds,0.9223430748684073

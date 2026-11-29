@@ -1,0 +1,37 @@
+{
+    "generated_at": "2026-11-29T07:04:22.273736+00:00",
+    "session_metadata": {
+        "year": 2025,
+        "country": "Azerbaijan",
+        "session_name": "Practice 3",
+        "session_key": 9899
+    },
+    "input_directory": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2025/azerbaijan/practice_3",
+    "dataset_statistics": {
+        "total_feature_files": 10,
+        "total_lap_summary_files": 10,
+        "total_drivers": 1,
+        "total_laps": 10,
+        "total_telemetry_samples": 4660,
+        "feature_columns": 52,
+        "drivers": [
+            "STR"
+        ],
+        "laps_per_driver": {
+            "STR": 10
+        }
+    },
+    "quality_statistics": {
+        "total_quality_reports": 12,
+        "passed": 10,
+        "review_required": 2,
+        "unknown_status": 0,
+        "report_read_errors": []
+    },
+    "outputs": {
+        "session_features": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2025/azerbaijan/practice_3/session_aggregate/session_features.csv",
+        "session_lap_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2025/azerbaijan/practice_3/session_aggregate/session_lap_summary.csv",
+        "session_driver_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2025/azerbaijan/practice_3/session_aggregate/session_driver_summary.csv",
+        "session_report": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2025/azerbaijan/practice_3/session_aggregate/session_report.json"
+    }
+}

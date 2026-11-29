@@ -1,0 +1,3 @@
+driver,brake_active_samples,mean_feature_deceleration,mean_recalculated_deceleration,mean_absolute_discrepancy,maximum_absolute_discrepancy,samples_above_15_mps2,samples_with_large_time_gap
+VER,60,20.88932025669052,20.847232714602978,0.0420875420875426,2.5252525252525326,39,0
+LEC,56,22.011403458612307,21.918397506231354,0.09300595238095201,5.208333333333304,31,0

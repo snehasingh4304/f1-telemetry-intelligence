@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Local cache and raw telemetry
+data/cache/
+data/raw/
+
+# Backup files
+*_backup*.py

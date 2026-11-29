@@ -1,0 +1,3 @@
+driver,total_events,passed_events,flagged_events,maximum_sampling_gap,average_sampling_gap,total_boundary_anomalies,total_sampling_gap_flags,pass_percentage
+LEC,7,6,1,0.48,0.4055714285714286,1,0,85.71428571428571
+VER,7,6,1,0.48,0.41714285714285715,1,0,85.71428571428571

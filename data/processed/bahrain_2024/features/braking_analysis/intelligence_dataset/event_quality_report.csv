@@ -1,0 +1,15 @@
+driver,braking_zone_id,event_maximum_sampling_gap_seconds,event_telemetry_sample_count,sampling_gap_flag,boundary_anomaly_flag,sampling_data_missing_flag,event_match_flag,event_completeness_flag,data_quality_flag,quality_warning_reasons,quality_status
+VER,1,0.4,13,False,False,False,True,True,False,No quality warnings,PASS
+VER,2,0.36,10,False,True,False,True,True,True,Pre-braking boundary anomaly,REVIEW
+VER,3,0.4,10,False,False,False,True,True,False,No quality warnings,PASS
+VER,4,0.44,13,False,False,False,True,True,False,No quality warnings,PASS
+VER,5,0.48,8,False,False,False,True,True,False,No quality warnings,PASS
+VER,6,0.44,9,False,False,False,True,True,False,No quality warnings,PASS
+VER,7,0.4,10,False,False,False,True,True,False,No quality warnings,PASS
+LEC,1,0.439,11,False,False,False,True,True,False,No quality warnings,PASS
+LEC,2,0.4,9,False,False,False,True,True,False,No quality warnings,PASS
+LEC,3,0.32,12,False,False,False,True,True,False,No quality warnings,PASS
+LEC,4,0.36,11,False,False,False,True,True,False,No quality warnings,PASS
+LEC,5,0.36,9,False,False,False,True,True,False,No quality warnings,PASS
+LEC,6,0.48,7,False,False,False,True,True,False,No quality warnings,PASS
+LEC,7,0.48,8,False,True,False,True,True,True,Pre-braking boundary anomaly,REVIEW

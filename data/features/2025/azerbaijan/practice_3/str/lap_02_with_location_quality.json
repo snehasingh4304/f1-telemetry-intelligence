@@ -1,0 +1,63 @@
+{
+    "generated_at": "2026-11-29T07:01:26.571843+00:00",
+    "dataset": {
+        "rows": 419,
+        "columns": 21
+    },
+    "missing_values": {},
+    "timestamp_quality": {
+        "missing_timestamps": 0,
+        "duplicate_timestamps": 0,
+        "non_positive_time_gaps": 0,
+        "median_time_gap_seconds": 0.24,
+        "maximum_time_gap_seconds": 0.96
+    },
+    "telemetry_range_validation": {
+        "speed": {
+            "invalid_count": 0,
+            "minimum_observed": 70.0,
+            "maximum_observed": 337.0
+        },
+        "throttle": {
+            "invalid_count": 1,
+            "minimum_observed": 0.0,
+            "maximum_observed": 104.0
+        },
+        "brake": {
+            "invalid_count": 1,
+            "minimum_observed": 0.0,
+            "maximum_observed": 104.0
+        },
+        "rpm": {
+            "invalid_count": 0,
+            "minimum_observed": 5862.0,
+            "maximum_observed": 12352.0
+        },
+        "n_gear": {
+            "invalid_count": 0,
+            "minimum_observed": 2.0,
+            "maximum_observed": 8.0
+        },
+        "lap_number": {
+            "invalid_count": 0,
+            "minimum_observed": 2.0,
+            "maximum_observed": 2.0
+        }
+    },
+    "location_quality": {
+        "location_available": true,
+        "matched_samples": 419,
+        "unmatched_samples": 0,
+        "match_percentage": 100.0
+    },
+    "quality_checks": {
+        "missing_timestamps": 0,
+        "duplicate_timestamps": 0,
+        "invalid_telemetry_values": 2,
+        "location_match_percentage": 100.0
+    },
+    "issues": [
+        "Invalid telemetry values detected."
+    ],
+    "overall_status": "REVIEW_REQUIRED"
+}

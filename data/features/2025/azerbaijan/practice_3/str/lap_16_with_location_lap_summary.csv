@@ -1,0 +1,2 @@
+driver_acronym,lap_number,mean_speed,maximum_speed,minimum_speed,mean_throttle,mean_brake,maximum_rpm,mean_acceleration,maximum_acceleration,maximum_deceleration,braking_samples,heavy_braking_samples,gear_changes,drs_samples,mean_coordinate_velocity,cornering_candidates
+STR,16,209.20580474934036,340,70,65.37467018469657,25.857519788918207,12191,0.06576381692405579,22.569444444444418,46.006944444444464,98,69,63,59,581.5675517977596,76

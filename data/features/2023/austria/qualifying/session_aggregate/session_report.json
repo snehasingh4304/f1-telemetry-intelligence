@@ -1,0 +1,37 @@
+{
+    "generated_at": "2026-11-29T06:59:16.608978+00:00",
+    "session_metadata": {
+        "year": 2023,
+        "country": "Austria",
+        "session_name": "Qualifying",
+        "session_key": 9112
+    },
+    "input_directory": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2023/austria/qualifying",
+    "dataset_statistics": {
+        "total_feature_files": 12,
+        "total_lap_summary_files": 12,
+        "total_drivers": 1,
+        "total_laps": 12,
+        "total_telemetry_samples": 3410,
+        "feature_columns": 52,
+        "drivers": [
+            "ALB"
+        ],
+        "laps_per_driver": {
+            "ALB": 12
+        }
+    },
+    "quality_statistics": {
+        "total_quality_reports": 13,
+        "passed": 12,
+        "review_required": 1,
+        "unknown_status": 0,
+        "report_read_errors": []
+    },
+    "outputs": {
+        "session_features": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2023/austria/qualifying/session_aggregate/session_features.csv",
+        "session_lap_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2023/austria/qualifying/session_aggregate/session_lap_summary.csv",
+        "session_driver_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2023/austria/qualifying/session_aggregate/session_driver_summary.csv",
+        "session_report": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/features/2023/austria/qualifying/session_aggregate/session_report.json"
+    }
+}

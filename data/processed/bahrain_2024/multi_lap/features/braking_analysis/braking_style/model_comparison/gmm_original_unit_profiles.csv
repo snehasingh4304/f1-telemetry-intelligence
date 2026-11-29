@@ -1,0 +1,3 @@
+gmm_cluster,entry_speed,speed_reduction_pct,speed_reduction_rate_kmh_s,mean_deceleration,braking_phase_ratio
+0,263.79,48.86,82.3,21.91,0.67
+1,281.59,52.3,80.77,19.8,0.76

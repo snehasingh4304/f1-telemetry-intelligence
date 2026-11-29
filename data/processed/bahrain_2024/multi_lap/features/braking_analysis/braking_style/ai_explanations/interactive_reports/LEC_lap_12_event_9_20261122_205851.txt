@@ -1,0 +1,21 @@
+Driver and Event:
+Braking Characteristics:
+- Driver: LEC
+- Event ID: 9 on Lap 12
+
+Braking Characteristics:
+- Entry Speed: 241.00 km/h
+- Speed Reduction Percentage: 39.00%
+- Speed Reduction Rate: 90.30 km/h/s
+- Braking Phase Ratio: 0.553
+
+Unusual Observations:
+- Braking Phase Ratio is lower than the cluster average (z-score: -2.613)
+
+Engineering Interpretation:
+The braking event observed for driver LEC on lap 12 of Event ID 9 belongs to cluster 1, identified as 'Lower-entry-speed braking'. This cluster generally represents braking events with comparatively lower entry speeds. The specific braking characteristics indicate a significant speed reduction (39.00%) at an entry speed of 241.00 km/h, resulting in a speed reduction rate of 90.30 km/h/s and a braking phase ratio of 0.553.
+
+The unusual observation is the lower than average Braking Phase Ratio (z-score: -2.613), which suggests that this event may have an atypical braking pattern relative to other events in the same cluster. This deviation should not be interpreted as proof of superior or inferior driving performance, but rather highlights a statistical anomaly within the dataset.
+
+Data Limitations:
+The available telemetry identifies the observed pattern but does not establish its underlying cause.

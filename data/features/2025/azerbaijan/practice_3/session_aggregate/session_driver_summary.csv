@@ -1,0 +1,2 @@
+driver_acronym,total_laps,average_speed,maximum_speed,average_acceleration,average_braking_samples,average_heavy_braking_samples,average_gear_changes,average_drs_samples
+STR,10,180.80762057800823,347,-0.21487298705266972,98.8,80.0,57.5,45.7

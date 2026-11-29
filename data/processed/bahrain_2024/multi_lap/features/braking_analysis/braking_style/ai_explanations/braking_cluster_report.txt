@@ -1,0 +1,46 @@
+F1 TELEMETRY INTELLIGENCE
+AI BRAKING STYLE EXPLANATION REPORT
+============================================================
+
+Dataset overview:
+This report summarizes exploratory braking patterns identified from selected Bahrain 2024 qualifying telemetry.
+
+Important methodological limitations:
+- The analysis uses selected laps from two drivers.
+- The dataset represents one qualifying session at one circuit.
+- Cluster labels are descriptive interpretations of an unsupervised model.
+- The unusual-value threshold is exploratory and has not been independently validated.
+- These clusters do not establish driver superiority.
+
+CLUSTER PROFILES
+============================================================
+
+Cluster 0: Sustained braking
+Number of events: 45
+This cluster generally shows a sustained braking pattern, with a relatively high braking phase ratio.
+Average entry speed: 280.44 km/h
+Average speed reduction: 52.72%
+Average speed reduction rate: 78.42 km/h/s
+Average braking phase ratio: 0.776
+
+Cluster 1: Lower-entry-speed braking
+Number of events: 20
+This cluster generally represents braking events with comparatively lower entry speeds.
+Average entry speed: 258.65 km/h
+Average speed reduction: 54.02%
+Average speed reduction rate: 75.58 km/h/s
+Average braking phase ratio: 0.734
+
+Cluster 2: Higher-rate braking
+Number of events: 24
+This cluster generally shows a higher speed-reduction rate and a relatively lower braking phase ratio.
+Average entry speed: 282.08 km/h
+Average speed reduction: 46.07%
+Average speed reduction rate: 91.28 km/h/s
+Average braking phase ratio: 0.637
+
+
+INTERPRETATION
+============================================================
+The clusters represent different statistical patterns in braking events. Considerable overlap may exist between clusters, and the labels should be treated as provisional.
+Further validation using additional circuits, sessions, drivers, and telemetry conditions is required before drawing broader conclusions.

@@ -1,0 +1,39 @@
+{
+    "generated_at": "2026-11-25T15:59:43.783101+00:00",
+    "session_metadata": {
+        "year": 2024,
+        "country": "Bahrain",
+        "session_name": "Qualifying",
+        "session_key": 9468
+    },
+    "input_directory": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/bahrain_2024/universal_preprocessed",
+    "dataset_statistics": {
+        "total_feature_files": 12,
+        "total_lap_summary_files": 12,
+        "total_drivers": 2,
+        "total_laps": 12,
+        "total_telemetry_samples": 4256,
+        "feature_columns": 52,
+        "drivers": [
+            "LEC",
+            "VER"
+        ],
+        "laps_per_driver": {
+            "LEC": 6,
+            "VER": 6
+        }
+    },
+    "quality_statistics": {
+        "total_quality_reports": 12,
+        "passed": 12,
+        "review_required": 0,
+        "unknown_status": 0,
+        "report_read_errors": []
+    },
+    "outputs": {
+        "session_features": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/bahrain_2024/session_output/session_features.csv",
+        "session_lap_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/bahrain_2024/session_output/session_lap_summary.csv",
+        "session_driver_summary": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/bahrain_2024/session_output/session_driver_summary.csv",
+        "session_report": "/Users/snehasingh/Documents/f1-telemetry-intelligence/data/processed/bahrain_2024/session_output/session_report.json"
+    }
+}

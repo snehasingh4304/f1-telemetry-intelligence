@@ -1,0 +1,2 @@
+driver_acronym,lap_number,mean_speed,maximum_speed,minimum_speed,mean_throttle,mean_brake,maximum_rpm,mean_acceleration,maximum_acceleration,maximum_deceleration,braking_samples,heavy_braking_samples,gear_changes,drs_samples,mean_coordinate_velocity,cornering_candidates
+LEC,9,217.49859943977592,317,65,75.36134453781513,15.966386554621849,12057,0.12467715061010183,27.662517289073296,54.78395061728395,57,51,42,95,602.6799174149272,71

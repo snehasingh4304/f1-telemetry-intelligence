@@ -1,0 +1,45 @@
+=================================================================
+BRAKING QUALITY INTELLIGENCE REPORT
+BAHRAIN 2024 QUALIFYING
+=================================================================
+
+1. DATASET OVERVIEW
+Total braking events: 14
+Total analytical features: 85
+
+2. EVENT QUALITY
+Passed events: 12
+Events requiring review: 2
+Pass percentage: 85.71%
+
+3. ANOMALY SUMMARY
+Boundary anomalies: 2
+Sampling gap anomalies: 0
+Missing sampling data: 0
+
+4. DRIVER SUMMARY
+driver  total_events  passed_events  flagged_events  maximum_sampling_gap  average_sampling_gap  total_boundary_anomalies  total_sampling_gap_flags  pass_percentage
+   LEC             7              6               1                  0.48              0.405571                         1                         0        85.714286
+   VER             7              6               1                  0.48              0.417143                         1                         0        85.714286
+
+5. EVENTS REQUIRING REVIEW
+driver  braking_zone_id      quality_warning_reasons
+   VER                2 Pre-braking boundary anomaly
+   LEC                7 Pre-braking boundary anomaly
+
+6. MISSING FEATURE VALUES
+                            feature  missing_values  missing_percentage
+time_to_95_percent_throttle_seconds              14          100.000000
+time_to_10_percent_throttle_seconds              11           78.571429
+    first_throttle_recovery_seconds               6           42.857143
+
+7. INTERPRETATION
+PASS means the event satisfies the implemented quality rules.
+REVIEW means at least one quality warning was detected.
+A warning does not automatically make an event invalid.
+Event sampling threshold: 0.5 seconds.
+The sampling threshold is provisional and exploratory.
+
+=================================================================
+END OF REPORT
+=================================================================

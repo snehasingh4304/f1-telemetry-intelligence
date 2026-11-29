@@ -1,0 +1,68 @@
+{
+    "input_directory": "data/processed/bahrain_2024/multi_lap/location/VER",
+    "total_files": 6,
+    "successful_files": 6,
+    "failed_files": 0,
+    "results": [
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_02_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 345,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_02_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_02_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_02_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_05_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 356,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_05_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_05_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_05_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_08_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 350,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_08_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_08_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_08_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_11_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 369,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_11_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_11_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_11_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_13_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 354,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_13_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_13_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_13_with_location_quality.json"
+        },
+        {
+            "input_file": "data/processed/bahrain_2024/multi_lap/location/VER/lap_16_with_location.csv",
+            "status": "SUCCESS",
+            "rows": 353,
+            "feature_columns": 52,
+            "summary_rows": 1,
+            "features_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_16_with_location_features.csv",
+            "summary_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_16_with_location_lap_summary.csv",
+            "quality_file": "data/processed/bahrain_2024/universal_preprocessed/VER/lap_16_with_location_quality.json"
+        }
+    ]
+}

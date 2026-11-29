@@ -1,0 +1,5 @@
+,entry_speed,entry_speed,entry_speed,entry_speed,speed_reduction_pct,speed_reduction_pct,speed_reduction_pct,speed_reduction_pct,speed_reduction_rate_kmh_s,speed_reduction_rate_kmh_s,speed_reduction_rate_kmh_s,speed_reduction_rate_kmh_s,mean_deceleration,mean_deceleration,mean_deceleration,mean_deceleration,braking_phase_ratio,braking_phase_ratio,braking_phase_ratio,braking_phase_ratio
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+cluster,,,,,,,,,,,,,,,,,,,,
+0,-0.939,1.057,-2.7,0.799,-0.957,0.98,-2.806,0.683,0.058,1.235,-1.893,2.18,0.364,0.964,-1.267,2.105,-0.758,0.926,-2.893,0.53
+1,0.431,0.496,-0.95,1.106,0.439,0.542,-0.682,1.864,-0.027,0.813,-2.056,1.763,-0.167,0.917,-2.696,2.11,0.348,0.757,-1.645,1.716

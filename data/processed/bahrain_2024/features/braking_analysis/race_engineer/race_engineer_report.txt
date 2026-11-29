@@ -1,0 +1,43 @@
+======================================================================
+AI RACE ENGINEER
+BRAKING ANOMALY INVESTIGATION REPORT
+BAHRAIN 2024 QUALIFYING
+======================================================================
+
+Driver: LEC
+Braking Zone: 1
+Anomaly Score: -0.08936
+
+ENGINEERING OBSERVATIONS:
+- High braking entry speed observed.
+- Calculated mean deceleration is elevated.
+- Peak deceleration estimate is unusually high. Inspect sampling and signal quality.
+- Braking boundary overhead is relatively high.
+
+ENGINEERING RECOMMENDATIONS:
+- Inspect raw speed and timestamp signals around peak deceleration.
+- Review pre-braking and post-braking observation windows.
+- Compare entry speed with other laps at the same spatial braking location.
+
+----------------------------------------------------------------------
+
+Driver: VER
+Braking Zone: 1
+Anomaly Score: -0.01319
+
+ENGINEERING OBSERVATIONS:
+- High braking entry speed observed.
+- Braking duration is relatively long compared with this sample.
+- Calculated mean deceleration is elevated.
+
+ENGINEERING RECOMMENDATIONS:
+- Compare entry speed with other laps at the same spatial braking location.
+- Compare braking duration and speed profile across repeated laps.
+
+----------------------------------------------------------------------
+
+Note: Anomaly detection identifies unusual observations.
+It does not establish driver error or vehicle failure.
+Recommendations require engineering validation.
+
+======================================================================

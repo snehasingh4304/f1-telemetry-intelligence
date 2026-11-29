@@ -1,0 +1,2 @@
+driver_acronym,lap_number,mean_speed,maximum_speed,minimum_speed,mean_throttle,mean_brake,maximum_rpm,mean_acceleration,maximum_acceleration,maximum_deceleration,braking_samples,heavy_braking_samples,gear_changes,drs_samples,mean_coordinate_velocity,cornering_candidates
+ALB,8,238.52777777777777,325,68,74.8015873015873,18.253968253968253,12067,0.06844719525123003,19.097222222222186,59.0277777777778,46,43,34,90,672.2237963039598,49

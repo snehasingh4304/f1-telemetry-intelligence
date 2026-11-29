@@ -1,0 +1,3 @@
+driver,braking_zone_id,anomaly_score,explanation
+LEC,1,-0.08936372830009831,"mean_deceleration: 28.80, higher than the sample median (20.28); maximum_deceleration: 93.75, higher than the sample median (40.67); braking_boundary_overhead: 0.76, higher than the sample median (0.56)"
+VER,1,-0.013193635744383148,"entry_speed: 314.00, higher than the sample median (285.00); active_duration_seconds: 2.60, higher than the sample median (1.78); mean_deceleration: 25.53, higher than the sample median (20.28)"
